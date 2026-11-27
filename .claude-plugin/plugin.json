@@ -1,0 +1,1 @@
+{ "name": "arabic-rtl", "version": "0.1.0", "description": "Draws chat lines that contain Arabic right-to-left, even when they start with an English word or a number." }

@@ -1,0 +1,5 @@
+{
+  "name": "arabic-rtl",
+  "owner": { "name": "medTalaghroum" },
+  "plugins": [{ "name": "arabic-rtl", "source": "./" }]
+}
